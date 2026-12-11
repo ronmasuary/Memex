@@ -37,7 +37,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 20
           cache: npm
@@ -106,7 +106,7 @@ jobs:
           name: memex-release
           path: out
 
-      - uses: softprops/action-gh-release@v3.0.4
+      - uses: softprops/action-gh-release@v3.0.5
         with:
           files: out/*
           generate_release_notes: true
@@ -128,7 +128,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 20
           registry-url: https://registry.npmjs.org
